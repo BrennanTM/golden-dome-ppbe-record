@@ -1,0 +1,9 @@
+# intermediate HTML written when the markdown sheets are rendered
+sheets/golden_dome_ppbe_phase_map_v1.html
+sheets/golden_dome_execution_record_v1.html
+sheets/golden_dome_requirements_trail_v1.html
+sheets/sm6_ppbe_instance_v1.html
+sheets/golden_dome_authorities_glossary_v1.html
+sheets/golden_dome_apportionments_v2.html
+.DS_Store
+__pycache__/
