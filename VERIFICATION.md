@@ -9,11 +9,12 @@ As of Dec. 12, 2026. This file records what was checked on the eight sheets, the
 3. **Citations.** Section, paragraph, and page numbers were opened and confirmed. Printed and PDF page numbers were reconciled document by document, and each sheet states its convention.
 4. **Consistency.** Every fact that appears on more than one sheet (counts, dates, totals, names of documents) was compared across the sheets.
 5. **Currency.** On Dec. 12, 2026 these were re-read: OMB's apportionment listing for the account, bill status on congress.gov, the armed services and appropriations committees' pages, GAO's and the Inspector General's lists, and the Department's releases.
-6. **After every render.** Every cited source number is defined and every defined number is cited; quotation marks balance; no company is named; the as-of line and byline are present; page counts match the table in the README.
+6. **Form.** One set of rules for dates, page cites, section cites, figures, and names was applied to all eight sheets. Every quotation and every number was compared before and after, and each renumbered source citation was confirmed to point to the same source.
+7. **After every render.** Every cited source number is defined and every defined number is cited; quotation marks balance; no company is named; the as-of line and byline are present; page counts match the table in the README.
 
 ## Corrections of substance
 
-Two rounds of line-by-line review were made on Dec. 12, 2026. Each proposed correction was itself checked against the source before it was applied. The corrections that changed a fact or a citation:
+Two rounds of line-by-line review, and a third pass on form and on the printed pages, were made on Dec. 12, 2026. Each proposed correction was itself checked against the source before it was applied. The corrections that changed a fact or a citation:
 
 | Sheet | Was | Is |
 |---|---|---|
@@ -21,6 +22,7 @@ Two rounds of line-by-line review were made on Dec. 12, 2026. Each proposed corr
 | Calendar | A CJCS report due 25 days after the budget, shown as a rule in force | The Code notes that the reporting requirement in 10 U.S.C. 153(c) terminated Dec. 31, 2021. |
 | Calendar | A note on a "delayed MYP contract award" attached to the FY2026 multiyear procurement | The note belongs to the FY2019 lot. The item now has no marker and says the record gives no award date. |
 | Standard Missile-6 | The second half of an FY2025 reprogramming "not found among the posted prior-approval actions" | The Navy's DD 1416 shows −15.0 above threshold and −15.0 below threshold; a below-threshold action is never a prior-approval action. |
+| Standard Missile-6 | Two pages of the FY2026 explanatory statement cited as printed pages | They are PDF pages of unnumbered tables that follow printed pp. 71 and 94; the cites are now marked so. |
 | Requirements trail | What governs missile defense decision points since a 2020 memorandum lapsed, listed as unknown | DoDD 5134.20E (Apr. 25, 2025) sets them and cancels that memorandum. |
 | Requirements trail | "Nominated June 18, 2025" | The nomination was received in the Senate June 16, 2025 and announced June 18. |
 | Execution record | A quotation cited to the September 2026 FMR | The words are in the superseded 2015 chapter. The sheet now quotes the current section and P.L. 119-75 §8007(a). |
